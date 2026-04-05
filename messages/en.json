@@ -1,0 +1,317 @@
+{
+  "meta": {
+    "title": "Dr. Liang Chih-Kai — Light & Nature Eye Clinic",
+    "description": "Dr. Liang Chih-Kai, prominent ophthalmologist in Taoyuan, Taiwan. Specialist in pediatric myopia control and orthokeratology. 2009 Business Weekly Top 100 Physician."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "expertise": "Expertise",
+    "clinics": "Clinics",
+    "publications": "Publications",
+    "book": "Book Appointment",
+    "langToggle": "中文"
+  },
+  "home": {
+    "hero": {
+      "badge": "2009 Business Weekly Top 100 Physician",
+      "tagline": "Light with Warmth, Return to Nature",
+      "subtitle": "Protecting Your Eye Health",
+      "description": "Dr. Liang Chih-Kai — ophthalmologist, clinic founder, and published author. Over 17 years of clinical experience dedicated to children's vision and myopia prevention.",
+      "ctaClinic": "Find a Clinic",
+      "ctaBook": "Book Appointment",
+      "scroll": "Explore"
+    },
+    "stats": {
+      "years": "Years of Experience",
+      "yearsValue": "17",
+      "yearsLabel": "+",
+      "clinics": "Clinics Founded",
+      "clinicsValue": "2",
+      "clinicsLabel": "",
+      "book": "Published Book",
+      "bookValue": "1",
+      "bookLabel": "",
+      "patients": "Vision Protected",
+      "patientsValue": "10k+",
+      "patientsLabel": "Patients"
+    },
+    "intro": {
+      "title": "Guarded by Light, Healed by Nature",
+      "p1": "Dr. Liang graduated from Chang Gung University School of Medicine and holds a Master's degree in Integrative Chinese-Western Medicine from China Medical University. After years of training at Taipei Veterans General Hospital and service in rural Hsinchu, he was named a Top 100 Physician by Business Weekly in 2009.",
+      "p2": "Believing that \"the eyes are the windows to the soul,\" Dr. Liang focuses on pediatric myopia control, using orthokeratology to safeguard children's visual development. His clinics in Taoyuan are designed with natural wood, living plants, and soft light — turning a medical visit into a healing experience.",
+      "learnMore": "Meet Dr. Liang"
+    },
+    "featured": {
+      "title": "The 'Perfect Myopia' Philosophy",
+      "body": "Mild myopia (~300 degrees) allows the eye to read naturally at close range in middle age — eliminating the need for reading glasses. Dr. Liang advocates for scientific myopia management that preserves this natural advantage.",
+      "link": "Learn About Myopia Control"
+    }
+  },
+  "about": {
+    "title": "About Dr. Liang Chih-Kai",
+    "subtitle": "From academic institutions to community clinics — a career of dedication to ophthalmic excellence.",
+    "bio": {
+      "title": "Biography",
+      "body": "Dr. Liang Chih-Kai is one of Taoyuan's most trusted ophthalmologists, combining deep clinical expertise with a genuine warmth for his patients. As founder of the Light & Nature Eye Clinics, he has pioneered a nature-integrated approach to eye care that has made his clinics beloved by families throughout the region."
+    },
+    "timeline": {
+      "title": "Education & Career",
+      "items": [
+        {
+          "year": "2003",
+          "title": "M.D., Chang Gung University School of Medicine",
+          "org": "Chang Gung University",
+          "desc": "Completed medical education and obtained medical license with distinction."
+        },
+        {
+          "year": "2005",
+          "title": "Ophthalmology Resident, Taipei Veterans General Hospital",
+          "org": "Taipei VGH",
+          "desc": "Rigorous ophthalmology training at one of Taiwan's top medical centers."
+        },
+        {
+          "year": "2007",
+          "title": "Attending Physician, Hsinchu Zudong Veterans Hospital",
+          "org": "Zudong Veterans Hospital",
+          "desc": "Rural medical service, protecting vision health in underserved communities."
+        },
+        {
+          "year": "2008",
+          "title": "Attending Ophthalmologist, Taoyuan Min-Sheng Hospital",
+          "org": "Min-Sheng Hospital",
+          "desc": "Seven to eight years as attending ophthalmologist, building extensive clinical expertise."
+        },
+        {
+          "year": "2009",
+          "title": "Business Weekly Top 100 Physician",
+          "org": "Business Weekly",
+          "desc": "Named among Taiwan's Top 100 Physicians, recognizing outstanding medical skill and patient care.",
+          "highlight": true
+        },
+        {
+          "year": "2012",
+          "title": "M.S., Integrative Chinese-Western Medicine, China Medical University",
+          "org": "China Medical University",
+          "desc": "Advanced degree deepening integrative medicine principles in clinical practice."
+        },
+        {
+          "year": "2016",
+          "title": "Founded Light & Nature Pediatric Eye Clinic",
+          "org": "Taoyuan District, Taoyuan City",
+          "desc": "Established a children-focused eye clinic with a nature-inspired therapeutic environment.",
+          "highlight": true
+        },
+        {
+          "year": "2020",
+          "title": "Founded Light & Nature Doctoral Eye Clinic",
+          "org": "Bade District, Taoyuan City",
+          "desc": "Expanded services for adult and elderly patients in Bade District.",
+          "highlight": true
+        }
+      ]
+    },
+    "credentials": {
+      "title": "Credentials & Affiliations",
+      "items": [
+        "2009 Business Weekly Top 100 Physician",
+        "Lecturer, National Yang-Ming University",
+        "MOE Vision Care Seed Instructor",
+        "Advisory Committee Member, National Health Bureau Myopia Prevention",
+        "Senior Member, SIAOA (Society of International Advancement of Orthokeratology Asia)",
+        "Advisory Committee, Refraction Division, Ophthalmological Society of Taiwan",
+        "Member, Taiwan Society of Cataract and Refractive Surgery",
+        "M.S. in Integrative Chinese-Western Medicine, China Medical University"
+      ]
+    },
+    "philosophy": {
+      "title": "Medical Philosophy",
+      "subtitle": "Return to Nature, Protected by Light",
+      "body": "Dr. Liang believes that the best ophthalmology goes beyond treating disease — it builds a long-term vision health partnership with each patient. He places special emphasis on children's visual development, convinced that scientific myopia management can preserve precious visual potential for a lifetime. His clinic spaces intentionally incorporate natural light, wood textures, and living plants, turning each visit into a restorative experience rather than a clinical ordeal.",
+      "values": [
+        {
+          "icon": "leaf",
+          "title": "Nature Heals",
+          "desc": "A healing environment designed with natural elements to put patients at ease."
+        },
+        {
+          "icon": "science",
+          "title": "Evidence-Based Precision",
+          "desc": "Evidence-based medicine combined with personalized vision management plans."
+        },
+        {
+          "icon": "child",
+          "title": "Children First",
+          "desc": "Deep expertise in pediatric myopia control, safeguarding the next generation's sight."
+        },
+        {
+          "icon": "community",
+          "title": "Community Roots",
+          "desc": "Active school education outreach, expanding vision care awareness across communities."
+        }
+      ]
+    }
+  },
+  "expertise": {
+    "title": "Areas of Expertise",
+    "subtitle": "Precision Western ophthalmology enhanced with integrative medicine — comprehensive eye care for all ages.",
+    "cta": "Learn More →",
+    "items": [
+      {
+        "id": "myopia",
+        "icon": "eye-child",
+        "title": "Pediatric Myopia Control",
+        "badge": "Signature Specialty",
+        "short": "Dr. Liang's defining expertise — scientifically slowing myopia progression in children.",
+        "detail": "Dr. Liang employs a multi-modal approach: orthokeratology, low-concentration atropine eye drops, outdoor activity guidance, and systematic vision tracking. He especially advocates for 'Perfect Myopia' (~300 degrees) — a managed myopia level where middle-aged patients can read without reading glasses, balancing distance and near vision naturally."
+      },
+      {
+        "id": "ortho-k",
+        "icon": "lens",
+        "title": "Orthokeratology (Ortho-K)",
+        "badge": "Certified Expert",
+        "short": "Specialty overnight contact lenses that gently reshape the cornea — clear vision by day, no glasses needed.",
+        "detail": "Orthokeratology uses specially designed gas-permeable rigid contact lenses worn during sleep to gently reshape the corneal curvature. By morning, patients enjoy clear uncorrected vision throughout the day. As a Senior Member of SIAOA, Dr. Liang brings extensive fitting and follow-up expertise to every patient."
+      },
+      {
+        "id": "retina",
+        "icon": "retina",
+        "title": "Retinal Diseases",
+        "badge": "",
+        "short": "Diagnosis and management of diabetic retinopathy, macular degeneration, and retinal detachment.",
+        "detail": "Using state-of-the-art fundus imaging, Dr. Liang provides early detection of retinal pathologies. Comprehensive evaluation of diabetic retinopathy, age-related macular degeneration, and retinal detachment, with personalized treatment planning tailored to each patient's needs."
+      },
+      {
+        "id": "cornea",
+        "icon": "cornea",
+        "title": "Corneal Diseases",
+        "badge": "",
+        "short": "Keratoconus, corneal infection, and corneal dry eye — expert diagnosis and long-term management.",
+        "detail": "Dr. Liang specializes in early detection and management of keratoconus, precise treatment of infectious keratitis, and comprehensive strategies for chronic dry eye syndrome — conditions that profoundly impact visual quality and quality of life."
+      },
+      {
+        "id": "cataract",
+        "icon": "cataract",
+        "title": "Cataract Assessment",
+        "badge": "",
+        "short": "Precision pre-surgical evaluation to help patients choose the optimal lens implant.",
+        "detail": "Complete pre-operative cataract assessment including corneal topography, axial length measurement, and IOL power calculation. Dr. Liang prioritizes post-surgical visual quality, guiding patients through the choice between monofocal, multifocal, and toric intraocular lenses."
+      },
+      {
+        "id": "general",
+        "icon": "general",
+        "title": "General Ophthalmology",
+        "badge": "",
+        "short": "Comprehensive routine eye care — from refractive prescriptions to glaucoma screening.",
+        "detail": "Full-spectrum general ophthalmology services including vision correction prescriptions, glaucoma screening, dry eye treatment, and conjunctivitis management. Dr. Liang builds complete long-term vision health records for each patient, monitoring trends over time."
+      }
+    ]
+  },
+  "clinics": {
+    "title": "Our Clinics",
+    "subtitle": "Two clinics, one promise — protecting your family's vision health with the warmth of light and nature.",
+    "hoursLabel": "Hours",
+    "phoneLabel": "Phone",
+    "addressLabel": "Address",
+    "getDirections": "Get Directions",
+    "bookAppt": "Book Online",
+    "clinic1": {
+      "name": "Light & Nature Pediatric Eye Clinic",
+      "tag": "Pediatric · Children's Vision",
+      "address": "2F, No. 302-5, Nanping Rd., Taoyuan District, Taoyuan City",
+      "phone": "(03) 358-6883",
+      "hours": "Mon–Sat 09:00–12:00 / 14:30–18:00 (Wed PM & Sat PM closed)",
+      "landmark": "Near Taoyuan Arts & Culture District, across from the Exhibition Center",
+      "focus": "Pediatric myopia control, ortho-K fitting, with WooEye optical center attached",
+      "design": "The clinic interior features forest-green tones, warm wood elements, and living plants — creating a calming space where children feel at ease during eye exams.",
+      "mapQuery": "桃園市桃園區南平路302-5號"
+    },
+    "clinic2": {
+      "name": "Light & Nature Doctoral Eye Clinic",
+      "tag": "Adult · Senior Eye Care",
+      "address": "Dazhi Rd., Bade District, Taoyuan City",
+      "phone": "Please call for details",
+      "hours": "Mon–Sat (please call for current schedule)",
+      "landmark": "Bade District, Taoyuan City",
+      "focus": "Adult and elderly eye care, led by Dr. Fang Yi-Ting",
+      "design": "Maintaining the Light & Nature philosophy, this clinic provides a quiet, comfortable space dedicated to adult patients' unique visual needs.",
+      "mapQuery": "桃園市八德區大智路"
+    },
+    "wooEye": {
+      "title": "WooEye — 吾愛親子光學館",
+      "desc": "Attached to our Pediatric Clinic, WooEye provides professional optometry and children's eyewear fitting. Featuring a wide selection of children's frames and one-on-one service by certified optometrists — ensuring every pair of glasses perfectly suits your child's face and vision needs.",
+      "tag": "Professional Optometry · Children's Frames"
+    },
+    "network": {
+      "title": "EYEPLUS Network",
+      "desc": "Light & Nature Eye Clinics are proud members of the EYEPLUS 聚英視光 alliance, sharing professional medical resources and optometry service networks across Taiwan."
+    }
+  },
+  "publications": {
+    "title": "Publications & Media",
+    "subtitle": "Translating clinical expertise into accessible health guidance — protecting more children's vision.",
+    "book": {
+      "title": "\"Save Our Children's Vision\"",
+      "subtitle": "救救孩子的惡視力",
+      "publisher": "China Times Publishing",
+      "desc": "This book distills Dr. Liang's years of clinical experience into accessible guidance for parents. Written in plain language, it walks families through the causes of myopia, control strategies, and daily lifestyle adjustments. It became a bestseller on the health charts at Eslite and Books.com.tw — a must-read for families navigating Taiwan's myopia epidemic.",
+      "topics": ["Causes and mechanisms of myopia", "Complete guide to orthokeratology", "Correct use of low-concentration atropine", "Home vision protection strategies", "School-based vision health cooperation"],
+      "cta": "Learn More"
+    },
+    "media": {
+      "title": "Media Coverage & Interviews",
+      "items": [
+        {
+          "outlet": "Business Weekly",
+          "title": "2009 Top 100 Physician Selection",
+          "desc": "Recognized by Business Weekly among Taiwan's Top 100 Physicians for outstanding medical skill and genuine patient care."
+        },
+        {
+          "outlet": "Health Magazine",
+          "title": "Pediatric Myopia Control Feature Interview",
+          "desc": "Sharing the latest myopia prevention concepts and clinical experience with orthokeratology."
+        },
+        {
+          "outlet": "Television Health Programs",
+          "title": "Eye Care Expert Appearances",
+          "desc": "Invited to multiple television health programs to promote evidence-based vision care to the general public."
+        }
+      ]
+    },
+    "outreach": {
+      "title": "Community Education & Outreach",
+      "items": [
+        {
+          "icon": "camp",
+          "title": "Eye Care Little Soldier Camps",
+          "desc": "Vision health summer camps designed for elementary school children — combining games and education to make eye care a lifelong habit."
+        },
+        {
+          "icon": "theater",
+          "title": "School Theater Programs",
+          "desc": "Bringing engaging theatrical performances into schools to deliver eye health messages in ways that resonate with children and teachers alike."
+        },
+        {
+          "icon": "video",
+          "title": "Vision Health Video Series",
+          "desc": "A series of educational eye care videos played in clinic waiting areas and distributed online, extending care beyond the clinic walls."
+        },
+        {
+          "icon": "school",
+          "title": "MOE Vision Care Seed Instructor",
+          "desc": "Appointed by the Ministry of Education to train school faculty in vision health — embedding eye care into everyday education."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "brand": "Light & Nature Eye Clinics",
+    "tagline": "Light with Warmth, Return to Nature",
+    "nav": "Quick Links",
+    "contact": "Contact Us",
+    "phone1": "Pediatric Clinic: (03) 358-6883",
+    "address1": "2F, No. 302-5, Nanping Rd., Taoyuan District, Taoyuan City",
+    "copyright": "© 2024 Dr. Liang Chih-Kai · Light & Nature Eye Clinics. All rights reserved.",
+    "disclaimer": "Website content is for educational purposes only. Please consult a physician for medical advice."
+  }
+}
